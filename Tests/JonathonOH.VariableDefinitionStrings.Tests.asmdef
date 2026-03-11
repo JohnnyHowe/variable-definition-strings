@@ -1,14 +1,14 @@
 {
-    "name": "com.jonathonoh.dictionaryextensions.tests",
+    "name": "JonathonOH.VariableDefinitionStrings.Tests",
     "rootNamespace": "",
     "references": [
         "UnityEngine.TestRunner",
         "UnityEditor.TestRunner",
-        "com.jonathonoh.dictionaryextensions"
+        "JonathonOH.VariableDefinitionStrings"
     ],
     "includePlatforms": [
         "Editor"
-	],
+    ],
     "excludePlatforms": [],
     "allowUnsafeCode": false,
     "overrideReferences": true,
